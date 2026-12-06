@@ -2,6 +2,14 @@
 
 Unlock GnuPG keys on login
 
+## This repo is archived
+
+I stopped using `pass` and `gpg` long ago, and, as @kronikpillow recently
+noticed, I have not been paying attention to this tool and the handful of
+long-open issues in quite a while now. Sorry to those who found their issues
+unanswered. But aside from the rough edges, the tool should mostly still work
+if you want to try or continue using it.
+
 ## What is it?
 
 A PAM module that hands over your login password to `gpg-agent`, which can be
